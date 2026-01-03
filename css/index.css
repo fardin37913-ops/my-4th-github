@@ -14,3 +14,12 @@ p{
     text-decoration: dotted;
     text-transform: none;
 }
+.marge{
+    background-image: url(../images/WhatsApp\ Image\ 2025-11-27\ at\ 21.48.06_3bc35d70.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    text-align: center;
+    background-attachment:fixed;
+    
+}
